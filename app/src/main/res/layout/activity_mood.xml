@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFF5E1"
+    tools:context=".MoodActivity">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/tvMoodTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Para cuando estés alegre"
+        android:textColor="#333333"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- CONTENEDOR DEL FRASCO + CORAZONES -->
+    <FrameLayout
+        android:id="@+id/framelayoutFrasco"
+        android:layout_width="406dp"
+        android:layout_height="607dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvMoodTitle"
+        app:layout_constraintVertical_bias="0.45">
+
+        <!-- Frasco grande -->
+        <ImageView
+            android:id="@+id/imgFrasco"
+            android:layout_width="wrap_content"
+            android:layout_height="617dp"
+            android:layout_gravity="center"
+            android:adjustViewBounds="true"
+            android:scaleType="fitCenter"
+            android:src="@drawable/frasco" />
+
+        <!-- CONTENEDOR VERTICAL DE CORAZONES DENTRO DEL FRASCO -->
+        <LinearLayout
+            android:id="@+id/layoutHeartsContainer"
+            android:layout_width="260dp"
+            android:layout_height="394dp"
+            android:layout_gravity="center_horizontal|bottom"
+            android:gravity="bottom|center_horizontal"
+            android:orientation="horizontal"
+            android:paddingBottom="70dp">
+
+            <!-- COLUMNA IZQUIERDA -->
+
+            <!-- COLUMNA DERECHA -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="411dp"
+                android:layout_weight="1"
+                android:gravity="bottom|center_horizontal"
+                android:orientation="vertical">
+
+                <ImageButton
+                    android:id="@+id/btnHeart1"
+                    android:layout_width="70dp"
+                    android:layout_height="58dp"
+                    android:layout_marginBottom="8dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonamarillo" />
+
+                <ImageButton
+                    android:id="@+id/btnHeart2"
+                    android:layout_width="76dp"
+                    android:layout_height="54dp"
+                    android:layout_marginBottom="8dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonceleste" />
+
+                <ImageButton
+                    android:id="@+id/btnHeart3"
+                    android:layout_width="65dp"
+                    android:layout_height="62dp"
+                    android:layout_marginBottom="8dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonverde" />
+
+                <ImageButton
+                    android:id="@+id/btnHeart4"
+                    android:layout_width="74dp"
+                    android:layout_height="43dp"
+                    android:layout_marginBottom="8dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonnaranja" />
+
+                <ImageButton
+                    android:id="@+id/btnHeart5"
+                    android:layout_width="63dp"
+                    android:layout_height="61dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonrojo" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="305dp"
+                android:layout_weight="1"
+                android:gravity="bottom|center_horizontal"
+                android:orientation="vertical">
+
+                <ImageButton
+                    android:id="@+id/btnHeart6"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginBottom="8dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonrosa" />
+
+                <ImageButton
+                    android:id="@+id/btnHeart7"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginBottom="8dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonrosa2" />
+
+                <ImageButton
+                    android:id="@+id/btnHeart8"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginBottom="8dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonazul" />
+
+                <ImageButton
+                    android:id="@+id/btnHeart9"
+                    android:layout_width="64dp"
+                    android:layout_height="57dp"
+                    android:layout_marginBottom="8dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonmorado" />
+
+                <ImageButton
+                    android:id="@+id/btnHeart10"
+                    android:layout_width="64dp"
+                    android:layout_height="61dp"
+                    android:adjustViewBounds="true"
+                    android:background="@android:color/transparent"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/corazonverde" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </FrameLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

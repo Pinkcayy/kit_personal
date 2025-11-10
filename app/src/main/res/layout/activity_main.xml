@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fondomorado"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="¿Cómo te sientes hoy mochito?"
+        android:textColor="#A554D7"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.184" />
+
+    <Button
+        android:id="@+id/btnAlegre"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Alegre"
+        android:textAllCaps="false"
+        android:textColor="@color/colorTextLight"
+        android:background="@drawable/rounded_button"
+        app:layout_constraintTop_toBottomOf="@id/tvTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="24dp" />
+
+    <!-- Botón TRISTE -->
+    <Button
+        android:id="@+id/btnTriste"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Triste"
+        android:textAllCaps="false"
+        android:textColor="@color/colorTextLight"
+        android:background="@drawable/rounded_button"
+        app:layout_constraintTop_toBottomOf="@id/btnAlegre"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Botón ENOJADO -->
+    <Button
+        android:id="@+id/btnEnojado"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Enojado"
+        android:textAllCaps="false"
+        android:textColor="@color/colorTextLight"
+        android:background="@drawable/rounded_button"
+        app:layout_constraintTop_toBottomOf="@id/btnTriste"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Botón CANSADO -->
+    <Button
+        android:id="@+id/btnCansado"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Cansado"
+        android:textAllCaps="false"
+        android:textColor="@color/colorTextLight"
+        android:background="@drawable/rounded_button"
+        app:layout_constraintTop_toBottomOf="@id/btnEnojado"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Botón CUPONES -->
+
+    <TextView
+        android:id="@+id/tvTitulo2"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:padding="24dp"
+        android:text="EXTRA"
+        android:textColor="#A554D7"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.731" />
+
+    <Button
+        android:id="@+id/btnCupones"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginTop="80dp"
+        android:background="@drawable/rounded_button"
+        android:text="Cupones"
+        android:textAllCaps="false"
+        android:textColor="@color/colorTextLight"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnCansado" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
